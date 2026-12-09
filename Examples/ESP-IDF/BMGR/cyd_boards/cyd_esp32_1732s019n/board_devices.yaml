@@ -1,0 +1,23 @@
+devices:
+  - name: display_lcd
+    type: display_lcd
+    sub_type: spi
+    chip: st7789
+    config:
+      x_max: 170
+      y_max: 320
+      mirror_x: false
+      mirror_y: false
+      swap_xy: false
+      invert_color: true
+      io_spi_config:
+        cs_gpio_num: 10
+        dc_gpio_num: 11
+        pclk_hz: 40000000
+        spi_mode: 3
+      lcd_panel_config:
+        reset_gpio_num: 1
+        rgb_ele_order: LCD_RGB_ELEMENT_ORDER_RGB
+        bits_per_pixel: 16
+    peripherals:
+      - spi_name: spi_lcd

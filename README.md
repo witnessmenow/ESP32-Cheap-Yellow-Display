@@ -50,6 +50,8 @@ For details on how to get started with your CYD, please check out the [Setup and
 
 ## Code Examples
 
+- [ESP-IDF Board Manager example](/Examples/ESP-IDF/BMGR)
+
 ### The Basics
 
 A collection of examples demonstrating how to use the different features of the CYD, this is a good place to get started. [Check them out here.](/Examples/Basics)

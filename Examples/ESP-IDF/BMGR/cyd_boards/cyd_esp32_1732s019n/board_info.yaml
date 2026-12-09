@@ -1,0 +1,5 @@
+board: cyd_esp32_1732s019n
+chip: esp32s3
+version: 1.0.0
+description: ESP32-1732S019N with a 1.9-inch ST7789 IPS display
+manufacturer: Sunton
