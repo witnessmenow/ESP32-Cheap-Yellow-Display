@@ -1,0 +1,24 @@
+peripherals:
+  - name: spi_lcd
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 12
+        mosi_io_num: 13
+        miso_io_num: -1
+        quadwp_io_num: -1
+        quadhd_io_num: -1
+        max_transfer_sz: 2720  # 170 pixels × 8 rows × 2 bytes
+
+  - name: ledc_backlight
+    type: ledc
+    config:
+      gpio_num: 14
+      speed_mode: LEDC_LOW_SPEED_MODE
+      channel: LEDC_CHANNEL_0
+      timer_sel: LEDC_TIMER_0
+      freq_hz: 5000
+      duty_resolution: LEDC_TIMER_10_BIT
+      duty: 0

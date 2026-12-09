@@ -1,0 +1,5 @@
+/build/
+/managed_components/
+/dependencies.lock
+/sdkconfig*
+/components/gen_bmgr_codes/

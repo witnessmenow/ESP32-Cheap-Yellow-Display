@@ -1,0 +1,62 @@
+devices:
+  - name: display_lcd
+    type: display_lcd
+    sub_type: spi
+    chip: st7789
+    config:
+      x_max: 240
+      y_max: 320
+      mirror_x: true
+      invert_color: false
+      io_spi_config:
+        cs_gpio_num: 15
+        dc_gpio_num: 2
+        pclk_hz: 40000000
+        spi_mode: 0
+      lcd_panel_config:
+        reset_gpio_num: -1
+        rgb_ele_order: LCD_RGB_ELEMENT_ORDER_BGR
+        bits_per_pixel: 16
+    peripherals:
+      - spi_name: spi_lcd
+
+  - name: lcd_touch
+    type: custom
+    chip: xpt2046
+    dependencies:
+      atanisoft/esp_lcd_touch_xpt2046: "^1.0.6"
+    config:
+      cs_gpio_num: 33
+      irq_gpio_num: 36
+      x_max: 240
+      y_max: 320
+      mirror_x: true
+    peripherals:
+      - name: spi_touch
+
+  - name: rgb_red
+    type: gpio_ctrl
+    config:
+      active_level: 0
+      default_level: 1
+      init_level: 1
+    peripherals:
+      - gpio_name: gpio_rgb_red
+
+  - name: rgb_green
+    type: gpio_ctrl
+    config:
+      active_level: 0
+      default_level: 1
+      init_level: 1
+    peripherals:
+      - gpio_name: gpio_rgb_green
+
+  - name: rgb_blue
+    type: gpio_ctrl
+    config:
+      active_level: 0
+      default_level: 1
+      init_level: 1
+    peripherals:
+      - gpio_name: gpio_rgb_blue

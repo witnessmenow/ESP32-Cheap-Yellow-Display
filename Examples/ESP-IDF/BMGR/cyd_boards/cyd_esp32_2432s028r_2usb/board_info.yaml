@@ -1,0 +1,5 @@
+board: cyd_esp32_2432s028r_2usb
+chip: esp32
+version: 1.0.0
+description: ESP32-2432S028R with dual USB and ST7789
+manufacturer: Sunton

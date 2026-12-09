@@ -1,0 +1,47 @@
+devices:
+  - name: display_lcd
+    type: display_lcd
+    sub_type: spi
+    chip: st7789
+    config:
+      x_max: 170
+      y_max: 320
+      mirror_x: false
+      mirror_y: false
+      swap_xy: false
+      invert_color: true
+      io_spi_config:
+        cs_gpio_num: 10
+        dc_gpio_num: 11
+        pclk_hz: 40000000
+        spi_mode: 3
+      lcd_panel_config:
+        reset_gpio_num: 1
+        rgb_ele_order: LCD_RGB_ELEMENT_ORDER_RGB
+        bits_per_pixel: 16
+    peripherals:
+      - spi_name: spi_lcd
+
+  - name: lcd_touch
+    type: lcd_touch
+    sub_type: i2c
+    chip: gt911
+    dependencies:
+      espressif/esp_lcd_touch_gt911: "^1.1.1"
+    config:
+      io_i2c_config:
+        lcd_cmd_bits: 16
+        scl_speed_hz: 400000
+        flags:
+          disable_control_phase: true
+      touch_config:
+        x_max: 170
+        y_max: 320
+        rst_gpio_num: 3
+        int_gpio_num: 8
+        levels:
+          reset: 0
+          interrupt: 0
+    peripherals:
+      - i2c_name: i2c_touch
+        i2c_addr: [0xba, 0x28]  # 7-bit addresses 0x5D and 0x14, in probe order

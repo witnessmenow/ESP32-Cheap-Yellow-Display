@@ -1,0 +1,5 @@
+dependencies:
+  cyd_boards:
+    path: "../cyd_boards"
+  espressif/esp_board_manager: ">=0.7.6"
+  espressif/esp_lcd_touch: "^1.2.0"

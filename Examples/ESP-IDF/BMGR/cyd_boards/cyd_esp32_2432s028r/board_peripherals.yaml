@@ -1,0 +1,63 @@
+peripherals:
+  - name: spi_lcd
+    type: spi
+    role: master
+    config:
+      spi_bus_config:
+        spi_port: SPI2_HOST
+        sclk_io_num: 14
+        mosi_io_num: 13
+        miso_io_num: 12
+        quadwp_io_num: -1
+        quadhd_io_num: -1
+        max_transfer_sz: 3840  # 240 pixels × 8 rows × 2 bytes
+
+  # SPI3 is assigned to touch. The SD slot has separate SPI pins.
+  - name: spi_touch
+    type: spi
+    role: master
+    init_skip: true  # The touch device takes and releases the SPI3 reference.
+    config:
+      spi_bus_config:
+        spi_port: SPI3_HOST
+        sclk_io_num: 25
+        mosi_io_num: 32
+        miso_io_num: 39
+        quadwp_io_num: -1
+        quadhd_io_num: -1
+
+  - name: ledc_backlight
+    type: ledc
+    config:
+      gpio_num: 21
+      speed_mode: LEDC_LOW_SPEED_MODE
+      channel: LEDC_CHANNEL_0
+      timer_sel: LEDC_TIMER_0
+      freq_hz: 5000
+      duty_resolution: LEDC_TIMER_10_BIT
+      duty: 0
+
+  # The RGB LED is active low. Keep it off while the board initializes.
+  - name: gpio_rgb_red
+    type: gpio
+    role: io
+    config:
+      pin: 4
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+
+  - name: gpio_rgb_green
+    type: gpio
+    role: io
+    config:
+      pin: 16
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+
+  - name: gpio_rgb_blue
+    type: gpio
+    role: io
+    config:
+      pin: 17
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1

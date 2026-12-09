@@ -1,0 +1,8 @@
+version: 1.0.0
+description: Cheap Yellow Display board definitions for ESP Board Manager
+license: MIT
+url: https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display
+
+dependencies:
+  idf: ">=5.4"
+  espressif/esp_board_manager: ">=0.7.6"
