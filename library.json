@@ -57,6 +57,11 @@
       "name": "7.Hello Radio",
       "description": "Hello Radio",
       "url": "https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display/tree/main/Examples/Basics/7-HelloRadio"
+    },
+    {
+      "name": "8.Buttons",
+      "description": "TFT_eSPI touch buttons",
+      "url": "https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display/tree/main/Examples/Basics/8-Buttons"
     }
   ]
 }
