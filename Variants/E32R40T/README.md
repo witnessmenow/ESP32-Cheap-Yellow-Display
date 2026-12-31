@@ -23,13 +23,13 @@ See the [Variants README](../README.md#esp32-32e-40-lcdwiki-e32r40t) for the ful
 | Backlight on | HIGH |
 | Touch (XPT2046) CS | 33 |
 
-## 3D printable case
+## 3D printable desk stand
 
-A two-part protective case (back tray + front bezel, joined with 4x M3 screws) designed from the
-official LCDWIKI mechanical drawing. Files and print/assembly instructions are in
-[3dModels/](3dModels/).
+A three-part desk stand (tray, bezel and base, four M3x10 screws) that holds the board in portrait,
+tilted 12°, with the USB-C cable hidden in the base. It was modeled against the official LCDWIKI 3D
+model. Files and instructions are in [3dModels/](3dModels/).
 
-![Exploded view](3dModels/despiece.png)
+![3D view of the stand](3dModels/stand-front.jpg)
 
 ## Example project
 

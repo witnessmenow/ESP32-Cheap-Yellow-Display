@@ -78,14 +78,14 @@ UART, I2C, SPI). It is a larger cousin of the CYD, not a CYD.
 - [AliExpress](https://es.aliexpress.com/item/1005008239809369.html)
 - [LCDWIKI product page](https://www.lcdwiki.com/4.0inch_ESP32-32E_Display)
 
-A 3D printable case designed from the official LCDWIKI mechanical drawing is available here:
+A 3D printable desk stand designed from the official LCDWIKI board model is available here:
 [Variants/E32R40T](/Variants/E32R40T).
 
 #### PlatformIO Config
 
 ```
 [env:e32r40t]
-platform = espressif32
+platform = espressif32@7.0.1
 board = esp32dev
 framework = arduino
 monitor_speed = 115200
